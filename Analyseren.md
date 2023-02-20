@@ -2,7 +2,8 @@
 
 De Rijksmuseum API is een public API die wordt aangeboden door het Rijksmuseum. De API biedt toegang tot de collectie van het museum met meer dan 1 miljoen kunstwerken en historische objecten, waaronder schilderijen, tekeningen, foto's en beelden, etc.
 
-Om de API te gebruiken, kunt je HTTP-verzoeken doen naar de endpoints met een programmeertaal naar keuze. De API ondersteunt zowel HTTP GET- als POST-requests. Dit zijn een aantal bruikbare endpoints:
+Om de API te gebruiken, kunt je HTTP-verzoeken doen naar de endpoints. De API ondersteunt zowel HTTP GET- als POST-requests. 
+Dit zijn een aantal bruikbare endpoints:
 
 * `/collection` - Returns een lijst van kunstwerken in de collectie van het museum. De resultaten kunnen gefilterd worden door parameters mee te geven zoals "q" (zoekopdracht), "type" (type object) en "maker" (kunstenaar van het object). 
 * `/collection/{objectNumber}` - Returns details over een specifiek kunstwerk of object. De respons bevat metadata zoals de titel van het object, beschrijving, kunstenaar, creatiedatum en gebruikte materialen.
