@@ -1,6 +1,8 @@
 # Schetsen
 
 ## Versie 1
-![image info](./images/versie1.png)
+![De eerste versie van het ontwerp](./images/versie1.png)
 
 ## Versie 2
+![De tweede versie van het ontwerp](./images/versie2.jpg)
+![De tweede versie van het ontwerp](./images/states.jpg)
